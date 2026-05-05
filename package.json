@@ -13,10 +13,8 @@
   "main": "./dist/extension.js",
   "contributes": {
     "commands": [
-      {
-        "command": "extentions-vulnerability.helloWorld",
-        "title": "Hello World"
-      }
+      { "command": "extentions-vulnerability.helloWorld", "title": "Hello World" },
+      { "command": "extentions-vulnerability.showExtentions", "title": "showExtentions" }
     ]
   },
   "scripts": {
