@@ -1,6 +1,6 @@
 import * as vscode from 'vscode';
 
-export function showExtentions() {
+export function showExtensions() {
   console.log('begin test method.');
   const allExtensions = vscode.extensions.all;
   

@@ -18,12 +18,16 @@
         "title": "Hello World"
       },
       {
-        "command": "extentions-vulnerability.showExtentions",
-        "title": "showExtentions"
+        "command": "extentions-vulnerability.showExtensions",
+        "title": "showExtensions"
       },
       {
-        "command": "extentions-vulnerability.extentionsInfoExport",
-        "title": "extentionsInfoExport"
+        "command": "extentions-vulnerability.extensionsInfoExport",
+        "title": "extensionsInfoExport"
+      },
+      {
+        "command": "extentions-vulnerability.latestVersionExport",
+        "title": "latestVersionExport"
       },
       {
         "command": "extentions-vulnerability.dummy",
